@@ -1,0 +1,95 @@
+# ========================
+# 🐍 Python & General ML
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# ========================
+# 🧠 Machine Learning & Data
+# ========================
+# Ignore large datasets to avoid GitHub limits
+data/raw/
+data/processed/
+data/temp/
+
+# Ignore trained model weights (often >100MB)
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+ids/models/*.keras
+ids/models/*.json
+
+# TensorFlow/TensorBoard logs
+logs/
+training_logs/
+tensorboard/
+
+# ========================
+# 📦 Node.js & Hardhat
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+# ^ Keep package-lock.json if you want to lock versions, 
+#   but ignore it if you want fresh installs on other machines.
+
+# Hardhat Build Artifacts (These are re-generated on compile)
+contracts/artifacts/
+contracts/cache/
+contracts/typechain/
+contracts/coverage/
+contracts/coverage.json
+
+# ========================
+# 🔐 Security (CRITICAL)
+# ========================
+# Never commit your API keys or Private Keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+hardhat.config.js
+# ^ CAUTION: If you hardcoded your private key in hardhat.config.js, 
+#   you MUST ignore this file or revert to using a .env file.
+
+# ========================
+# 🖥️ IDE & OS Files
+# ========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

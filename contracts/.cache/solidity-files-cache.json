@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\garga\\Downloads\\Capstone-pro-main\\Capstone-pro-main\\contracts\\AlertMessagePropagation.sol": {
+      "lastModificationDate": 1760359360693,
+      "contentHash": "39710babd7cb6caa44aeb4768ccd89be",
+      "sourceName": "AlertMessagePropagation.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "AlertMessagePropagation"
+      ]
+    },
+    "C:\\Users\\garga\\Downloads\\Capstone-pro-main\\Capstone-pro-main\\contracts\\AttackPreventionAccessControl.sol": {
+      "lastModificationDate": 1760359360703,
+      "contentHash": "33e633732a3c36d1be3c6aa556fac949",
+      "sourceName": "AttackPreventionAccessControl.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "AttackPreventionAccessControl"
+      ]
+    }
+  }
+}

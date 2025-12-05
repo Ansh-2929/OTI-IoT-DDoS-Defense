@@ -1,0 +1,13 @@
+{
+  "name": "oti-iot",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "contracts"
+  ],
+  "scripts": {
+    "preprocess": "python scripts/preprocess_dataset.py --input data/raw --output data/processed --features configs/features_03_11.json",
+    "train": "python ids/train_models.py --data-dir data/processed --model all",
+    "serve:ids": "uvicorn ids.inference_service:app --reload"
+  }
+}
